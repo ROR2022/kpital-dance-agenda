@@ -64,7 +64,7 @@ El color de texto sobre `primary` se calcula solo (contraste WCAG), no se config
 | `coverImage` | Imagen de la portada del mes |
 | `coverImageAlt` | Texto alternativo de esa imagen (obligatorio, para accesibilidad) |
 | `links` | Redes/sitio web: `{ label, href }`, solo enlaces `https://` |
-| `contact` | Barra de contacto **siempre visible** en el encabezado (opcional, cada campo opcional): `{ facebook?, instagram?, tiktok?, whatsapp?, email? }`. Si un campo falta, su ícono no se muestra; si `contact` falta por completo, la barra no aparece |
+| `contact` | Barra de contacto **siempre visible** en el encabezado (opcional, cada campo opcional): `{ facebook?, instagram?, tiktok?, whatsapp?, email? }`. Si un campo falta **o está vacío (`""`)**, su ícono no se muestra; si `contact` falta por completo, la barra no aparece |
 | `services` | Servicios del negocio: `{ id, name, durationMinutes?, description? }` |
 | `menu` | Lista de productos/menú: `{ id, name, description?, priceLabel? }` |
 | `testimonials` | Testimonios: `{ id, name, quote }` |

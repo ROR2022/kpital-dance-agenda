@@ -1,0 +1,35 @@
+{
+  "name": "K’PITAL Dance",
+  "tagline": "La vida tiene demasiado ritmo como para quedarte sentado.",
+  "coverMessage": "Un espacio para llevar el ritmo de tus ensayos y eventos.",
+  "logo": "/logo-kpital-dance.png",
+  "logoMaskable": "/logo-kpital-dance-maskable.png",
+  "coverImage": "/portada-kpital-dance.png",
+  "coverImageAlt": "Fondo dorado y negro con ambiente de salón de baile",
+  "links": [],
+  "contact": {
+    "facebook": "https://www.facebook.com/kpitaldance",
+    "instagram": "https://www.instagram.com/kpitaldance",
+    "tiktok": "https://www.tiktok.com/@kpitaldance",
+    "whatsapp": "5217772499133"
+  },
+  "services": [
+    { "id": "xv-anos", "name": "XV años", "description": "Vals, entrada y baile sorpresa coreografiados para tu gran noche." },
+    { "id": "bodas", "name": "Bodas", "description": "Primer baile y coreografías grupales que hacen vibrar la pista." },
+    { "id": "graduaciones", "name": "Graduaciones", "description": "Montajes grupales para que toda la generación suba al escenario con ritmo." },
+    { "id": "clases-de-baile", "name": "Clases de baile", "description": "Salsa, bachata, ritmos latinos y vals en grupos reducidos." },
+    { "id": "eventos-sociales", "name": "Eventos sociales", "description": "Noches de baile, workshops y masterclasses para seguir aprendiendo." }
+  ],
+  "menu": [
+    { "id": "salsa", "name": "Salsa", "description": "Ritmo, giros y conexión con tu pareja.", "priceLabel": "Lun 19:00 y sáb 11:00 · Sede Centro" },
+    { "id": "bachata", "name": "Bachata", "description": "Movimiento de cadera y conexión cercana.", "priceLabel": "Mar 20:00 y sáb 12:30 · Sede Norte" },
+    { "id": "ritmos-latinos", "name": "Ritmos latinos", "description": "Cumbia, merengue y reguetón combinados.", "priceLabel": "Mié 19:00 · Sede Centro" },
+    { "id": "vals", "name": "Vals", "description": "Técnica clásica de salón para bodas y XV años.", "priceLabel": "Jue 20:00 · Sede Norte" }
+  ],
+  "testimonials": [
+    { "id": "valentina", "name": "Valentina R. (XV años)", "quote": "Nunca pensé que aprendería un vals así en tres meses. Mis invitados todavía hablan de la entrada." },
+    { "id": "mariana-diego", "name": "Mariana y Diego (Boda)", "quote": "Nuestro primer baile fue exactamente lo que soñamos. Nos acompañaron con paciencia en cada ensayo." },
+    { "id": "andrea", "name": "Andrea L. (Clases de baile)", "quote": "Llegué sin saber nada de salsa. Hoy disfruto cada fiesta y mi pareja de baile me pide más clases." },
+    { "id": "generacion", "name": "Generación 2026, Prepa Norte (Graduación)", "quote": "Coordinaron a sesenta alumnos y el montaje quedó increíble. Los padres se emocionaron desde la primera canción." }
+  ]
+}

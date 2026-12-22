@@ -1,0 +1,16 @@
+{
+  "tenantId": "kpital-dance",
+  "namespace": "kpital-dance-agenda-v1",
+  "primary": "#C7A978",
+  "accent": "#9C7F4A",
+  "background": "#F5F0E6",
+  "ink": "#0A0A0A",
+  "darkBackground": "#0A0A0A",
+  "defaultCategories": [
+    { "id": "xv-anos", "name": "XV años", "color": "#E8D5A8", "icon": "sparkles" },
+    { "id": "bodas", "name": "Bodas", "color": "#C7A978", "icon": "heart" },
+    { "id": "graduaciones", "name": "Graduaciones", "color": "#9C7F4A", "icon": "graduation-cap" },
+    { "id": "clases", "name": "Clases de baile", "color": "#6B2737", "icon": "music" },
+    { "id": "eventos", "name": "Eventos sociales", "color": "#4A3A1F", "icon": "party-popper" }
+  ]
+}

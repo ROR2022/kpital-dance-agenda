@@ -1,0 +1,8 @@
+[
+  { "id": "diciembre", "month": 12, "message": "La familia K’PITAL Dance te desea lo mejor en este próximo año. ¡Gracias por bailar con nosotros!" },
+  { "id": "navidad", "day": "12-25", "message": "¡Feliz Navidad! Que el ritmo no pare ni en vacaciones." },
+  { "id": "ano-nuevo-dia", "day": "01-01", "message": "¡Feliz año nuevo! Que este año venga lleno de ritmo y buenos pasos." },
+  { "id": "san-valentin", "day": "02-14", "message": "Feliz día del amor y la amistad. ¿Ya practicaste tu baile en pareja? 💃" },
+  { "id": "independencia", "day": "09-16", "message": "¡Feliz Día de la Independencia! Celebra bailando con todo tu ritmo." },
+  { "id": "aniversario", "from": "03-10", "to": "03-17", "message": "Esta semana celebramos nuestro aniversario 🎉 ¡Gracias por ser parte de esta familia!" }
+]

@@ -1,5 +1,6 @@
 export const interfaceContent = {
   app: { agenda: 'Mi agenda', privacy: 'Tus datos se quedan en este dispositivo.', footerSuffix: 'Agenda local', loading: 'Preparando tu agenda…', metadataSuffix: 'Agenda personal', metadataDescription: 'Una agenda privada para organizar eventos, citas y notas desde este dispositivo.' },
+  install: { label: 'Instalar app', iosHint: 'Toca "Compartir" y luego "Agregar a pantalla de inicio" para instalar esta app.', iosHintClose: 'Entendido' },
   navigation: { label: 'Navegación principal', calendar: 'Calendario', notes: 'Notas' },
   home: { greeting: 'Hola, qué gusto verte.', description: 'Un espacio tranquilo para organizar lo que importa.', notesTitle: 'Notas rápidas', monthTitle: 'Calendario', selectedDay: 'Este día', addToDate: 'Añadir a este día', search: 'Buscar eventos', searchLabel: 'Buscar eventos por nombre, lugar o notas', clearSearch: 'Limpiar búsqueda', today: 'Hoy', previous: 'Periodo anterior', next: 'Periodo siguiente', darkTheme: 'Activar tema oscuro', lightTheme: 'Activar tema claro', noSearchResults: 'No hay resultados para esa búsqueda.', footer: 'Un día a la vez, con intención.', noteLineOne: 'Un día a la vez,', noteLineTwo: 'con intención.' },
   theme: { label: 'Tema' },

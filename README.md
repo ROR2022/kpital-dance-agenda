@@ -163,3 +163,12 @@ No es necesario tocar `config/business.config.ts` (es solo el cargador que valid
 ### Nota: `config/studio.ts` no se edita por negocio
 
 `config/studio.ts` guarda el link de contacto discreto que aparece en el footer ("¿Te gustó la idea? Regala un calendario digital a tus clientes…"). A diferencia de `business.config.json` y `content.json`, este archivo es fijo para **todas** las copias de la plantilla; no se reemplaza al dar de alta un negocio nuevo, salvo que decidas quitar o cambiar ese link a propósito.
+
+### Botón "Instalar app" (PWA)
+
+En el encabezado aparece un botón para instalar la agenda como app (sin pasar por tiendas):
+
+- En Chrome/Edge/Android el navegador dispara el evento `beforeinstallprompt`; el botón lo captura y, al tocarlo, abre el diálogo nativo de instalación.
+- En iPhone/iPad (Safari) no existe ese evento; el botón, al tocarlo, muestra una instrucción breve ("Toca Compartir y luego Agregar a pantalla de inicio").
+- El botón se oculta automáticamente si la app ya está instalada (se detecta el modo `standalone`) o justo después de instalarla.
+- El texto es configurable en `config/content.ts` → clave `install` (`label`, `iosHint`, `iosHintClose`); no requiere tocar ningún componente.

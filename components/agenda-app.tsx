@@ -17,6 +17,7 @@ import { BusinessCard } from '@/components/business/business-card'
 import { MonthCover } from '@/components/business/month-cover'
 import { ContactBar } from '@/components/business/contact-bar'
 import { StudioPromo } from '@/components/studio-promo'
+import { InstallHint } from '@/components/pwa/install-hint'
 import { getToday, isValidLocalDate, formatLocalDate, parseLocalDate, monthDays } from '@/lib/dates'
 import { useAgendaData } from '@/hooks/use-agenda-data'
 import { businessConfig, businessContent, readableOn } from '@/config/business.config'
@@ -160,7 +161,7 @@ export function AgendaApp() {
         {businessContent.logo ? <Image className="brand-logo" src={businessContent.logo} alt="" width={44} height={44} priority /> : <span className="brand-mark" aria-hidden="true">{brandMark}</span>}
         <span className="brand-name"><strong>{brandName}</strong><small>{copy.app.agenda}</small></span>
       </a>
-      <div className="header-actions"><ContactBar /><span className="offline-label"><LockKeyhole aria-hidden="true" />{copy.app.privacy}</span><Button variant="ghost" size="icon" aria-label={theme === 'light' ? copy.home.darkTheme : copy.home.lightTheme} onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>{theme === 'light' ? <Moon /> : <Sun />}</Button></div>
+      <div className="header-actions"><ContactBar /><InstallHint /><span className="offline-label"><LockKeyhole aria-hidden="true" />{copy.app.privacy}</span><Button variant="ghost" size="icon" aria-label={theme === 'light' ? copy.home.darkTheme : copy.home.lightTheme} onClick={() => setTheme(theme === 'light' ? 'dark' : 'light')}>{theme === 'light' ? <Moon /> : <Sun />}</Button></div>
     </header>
     <nav className="desktop-rail" aria-label={copy.navigation.label}>
       <button type="button" className={`rail-link ${!notesOpen ? 'active' : ''}`} aria-current={!notesOpen ? 'page' : undefined} aria-label={copy.navigation.calendar} onClick={() => { setNotesOpen(false); setCalendarMode('month') }}><CalendarDays /><span>{copy.navigation.calendar}</span></button>
